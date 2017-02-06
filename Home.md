@@ -1,4 +1,4 @@
-![ARLISS Reference Design Launch](https://www.rocketmavericks.com/wp-content/uploads/referencedesigns/2711577861_f433c0aed7_z.jpg)
+![ARLISS Reference Design Launch](https://www.rocketmavericks.com/wp-content/uploads/referencedesigns/2712399652_e6a96fb178_z.jpg)
 
 #License
 
